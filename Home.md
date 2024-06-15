@@ -11,7 +11,7 @@
 
 [Repositorio Oficial](https://github.com/JulioRB9)
 
-## 🚩 TAbla de contenido
+## 🚩 Tabla de contenido
 
 - [`git`](https://git-scm.com/download/linux) | Software de control de versiones |
 - [`make`](https://www.gnu.org/software/make/) | GNU Make es una herramienta que controla la generación de ejecutables y otros archivos |

@@ -9,6 +9,8 @@
 ## 📦 Intro
 ¡Hola a todos! Este es mi espacio personal donde comparto ideas, tutoriales y reflexiones sobre temas que me apasionan. ¡Espero que disfruten explorando!
 
+Si te gustan mis artículos y quieres contribuir o sugerir temas, ¡estaré encantado de escucharte! Puedes contactarme a través de [enlace a tu perfil de GitHub] o dejando un comentario en los artículos
+
 [Repositorio Oficial](https://github.com/JulioRB9)
 
 ## 🚩 Tabla de contenido

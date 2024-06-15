@@ -9,7 +9,7 @@
 ## 📦 Intro
 ¡Hola a todos! Este es mi espacio personal donde comparto ideas, tutoriales y reflexiones sobre temas que me apasionan. ¡Espero que disfruten explorando!
 
-[Oficial stable](https://launchpad.net/~neovim-ppa/+archive/ubuntu/stable)
+[Repositorio Oficial](https://github.com/JulioRB9)
 
 ## 🚩 TAbla de contenido
 
